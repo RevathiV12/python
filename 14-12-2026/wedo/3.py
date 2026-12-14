@@ -1,0 +1,17 @@
+morning = {101, 102, 103, 106}
+afternoon = {103, 104, 105, 106}
+print(morning | afternoon)
+print(morning.union(afternoon))
+print((morning | afternoon) == morning.union(afternoon))
+print(morning & afternoon)
+print(morning.intersection(afternoon))
+print((morning & afternoon) == morning.intersection(afternoon))
+print(morning - afternoon)
+print(morning.difference(afternoon))
+print((morning - afternoon) == morning.difference(afternoon))
+print(afternoon - morning)
+print(afternoon.difference(morning))
+print((afternoon - morning) == afternoon.difference(morning))
+print(morning ^ afternoon)
+print(morning.symmetric_difference(afternoon))
+print((morning ^ afternoon) == morning.symmetric_difference(afternoon))

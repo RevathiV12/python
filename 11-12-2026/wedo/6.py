@@ -1,0 +1,6 @@
+tuple1 = (10, 20, 30, 40, 50, 60, 70, 80)
+print("Index 2 to 6:", tuple1[2:7])
+print("All elements:", tuple1[0:len(tuple1)])
+print("Beginning to index 4:", tuple1[:5])
+print("Index 2 to end:", tuple1[2:])
+print("First index greater than second:", tuple1[5:2])
