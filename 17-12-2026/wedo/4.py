@@ -1,13 +1,17 @@
-scores = [70, -1, 90, 70, 90, 101, 85]
-valid = []
-for s in scores:
-    if s >= 0 and s <= 100:
-        valid.append(s)
-unique = []
-for s in valid:
-    if s not in unique:
-        unique.append(s)
-unique.sort()
-print("Valid:", valid)
-print("Largest:", unique[-1])
-print("Runner-up:", unique[-2])
+def get_discounted_bill(bill, discount):
+    discounted = bill - (bill * discount / 100)
+    return discounted
+
+def display_bill(bill, discounted, prepaid):
+    balance = discounted - prepaid
+    print("Original Bill:", bill)
+    print("Discounted Bill:", discounted)
+    print("Prepaid Amount:", prepaid)
+    print("Balance Due:", balance)
+
+bill = 800
+discount = 10
+prepaid = 200
+
+discounted_amount = get_discounted_bill(bill, discount)
+display_bill(bill, discounted_amount, prepaid)

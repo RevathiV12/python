@@ -1,7 +1,14 @@
-# Sample list with 8 elements (indexes 0 to 7)
-list = [10, 20, 30, 40, 50, 60, 70, 80]
-print("Index 2 to 6:", list[2:6])
-print("Beginning to 5:", list[:5])
-print("Index 3 to end:", list[3:])
-print("Negative indexes:", list[-4:-1])
-print("Reverse order:", list[::-1])
+def check_prime(n):
+    if n <= 1:
+        print(n, "is not a prime number")
+        return
+
+    for i in range(2, n):
+        if n % i == 0:
+            print(n, "is not a prime number")
+            return
+
+    print(n, "is a prime number")
+
+num = int(input("Enter a number: "))
+check_prime(num)
